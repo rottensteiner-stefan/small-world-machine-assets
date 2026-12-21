@@ -6,8 +6,8 @@
   "kit": "characters",
   "version": "2.1.0",
   "description": "Stylized female character mannequin unified to the canonical Mixamo rig (36 joints incl. HandFingers/HandThumb, LeftHandMiddle1/RightHandMiddle1 grip sockets, and 3 ponytail bones, pure-white sclera, rounded chin, flat Y=0 sneaker soles, +Z-facing, 1.600 m, 2048px WebP PBR, OPAQUE).",
-  "triangles": 22729,
-  "materials": 1,
+  "triangles": 22200,
+  "materials": 2,
   "textures": [
     "diffuse",
     "roughness_metallic",
